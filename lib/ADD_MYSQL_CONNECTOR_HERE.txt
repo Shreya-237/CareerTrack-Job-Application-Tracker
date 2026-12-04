@@ -1,0 +1,1 @@
+Copy mysql-connector-j-8.0.33.jar into this folder. See README.md for where to find it.
